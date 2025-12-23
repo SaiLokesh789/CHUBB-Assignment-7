@@ -1,0 +1,95 @@
+# .NET / C# specific
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+*.user
+*.suo
+*.sln.iml
+.vs/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Entity Framework Core
+*.db
+*.db-shm
+*.db-wal
+
+# Visual Studio
+.vs/
+.vscode/
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.bin
+*.log
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+_Resharper*
+*.resharper
+
+# NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+
+# Local Environment
+appsettings.local.json
+appsettings.Development.json.local
+.env
+.env.local
+
+# Node / Angular specific
+node_modules/
+dist/
+build/
+*.tgz
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+.pnpm-debug.log*
+
+# Angular
+.angular/
+angular.json.local
+src/environments/environment.prod.ts.local
+
+# IDE
+.idea/
+*.sublime-workspace
+*.sublime-project
+.vscode/
+launch.json
+settings.json
+
+# OS specific
+.DS_Store
+Thumbs.db
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+
+# Temp files
+*.tmp
+*.temp
+*.bak
+*.backup
+~$*
+
+# macOS
+.AppleDouble
+.LSOverride
+*.swp
+*~
+.DS_Store

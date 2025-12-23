@@ -1,0 +1,49 @@
+<div class="form-container">
+  <h2>Login</h2>
+
+  <div *ngIf="errorMessage" class="error-message">
+    {{ errorMessage }}
+  </div>
+
+  <form [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+    <div class="form-group">
+      <label for="username">Username</label>
+      <input
+        type="text"
+        id="username"
+        formControlName="username"
+        [class.error]="f['username'].invalid && f['username'].touched"
+      />
+      <div
+        *ngIf="f['username'].invalid && f['username'].touched"
+        class="error-message"
+      >
+        Username is required
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="password">Password</label>
+      <input
+        type="password"
+        id="password"
+        formControlName="password"
+        [class.error]="f['password'].invalid && f['password'].touched"
+      />
+      <div
+        *ngIf="f['password'].invalid && f['password'].touched"
+        class="error-message"
+      >
+        Password is required
+      </div>
+    </div>
+
+    <button type="submit" class="btn btn-primary" [disabled]="loading">
+      {{ loading ? "Logging in..." : "Login" }}
+    </button>
+
+    <div class="text-center mt-2">
+      <p>Don't have an account? <a routerLink="/register">Register here</a></p>
+    </div>
+  </form>
+</div>

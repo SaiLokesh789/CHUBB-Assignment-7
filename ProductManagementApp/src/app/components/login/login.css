@@ -1,0 +1,12 @@
+.error {
+  border-color: #e74c3c !important;
+}
+
+a {
+  color: #3498db;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
